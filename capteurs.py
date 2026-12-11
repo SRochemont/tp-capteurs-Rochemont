@@ -11,4 +11,5 @@ def lire_mesures(chemin: str) -> list[dict]:
     with open(chemin, newline="", encoding="utf-8") as fichier:
         return list(csv.DictReader(fichier))
 
-# Les fonctions moyenne et depasse_seuil seront ajoutees dans les branches.
+def depasse_seuil(valeur, seuil):
+    return valeur > seuil
