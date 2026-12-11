@@ -13,3 +13,5 @@ def lire_mesures(chemin: str) -> list[dict]:
 
 def moyenne(valeurs):
     return sum(valeurs) / len(valeurs)
+def depasse_seuil(valeur, seuil):
+    return valeur > seuil
